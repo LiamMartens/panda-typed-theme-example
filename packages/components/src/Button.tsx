@@ -29,7 +29,7 @@ export const Button = ({
   return (
     <button type="button" className={button()}>
       {label}
-      <div className="util-1">aa</div>
+      <div className={css({ bg: 'brand.primary' })}>aa</div>
     </button>
   );
 };
