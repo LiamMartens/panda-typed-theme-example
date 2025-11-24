@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "moduleResolution": "bundler",
+    "module": "preserve",
+    "target": "esnext",
+    "jsx": "preserve",
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "outDir": "lib",
+    "skipLibCheck": true
+  },
+  "include": ["panda.config.ts", "src"],
+  "exclude": ["node_modules"]
+}

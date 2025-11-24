@@ -1,0 +1,29 @@
+{
+  "name": "theme-preset",
+  "type": "module",
+  "version": "1.0.0",
+  "exports": {
+    "./preset": {
+      "types": "./lib/preset.d.ts",
+      "import": "./lib/preset.mjs"
+    }
+  },
+  "dependencies": {
+    "tokens-preset": "*"
+  },
+  "peerDependencies": {
+    "@pandacss/dev": ">=1.5.0"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "^1.5.1",
+    "esbuild": "^0.27.0",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "prepare": "panda codegen",
+    "build:ts": "tsc -p .",
+    "build:js": "esbuild ./src/preset.ts --bundle --format=esm --resolve-extensions=.mjs,.js --outfile=./lib/preset.mjs",
+    "build": "run-p 'build:*'"
+  }
+}

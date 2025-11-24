@@ -1,0 +1,11 @@
+@layer reset, base, tokens, recipes, utilities;
+
+body {
+  background: gray;
+}
+
+@layer utilities {
+  .util-1 {
+    background-color: blue;
+  }
+}
